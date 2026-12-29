@@ -9,7 +9,7 @@
 - [ ] **죽은 코드(dead code)** — 아무도 부르지 않는 함수·내보내기·CSS 클래스 목록과 줄 수 (`engine/radio-engine.js` export 가 `app/app.js`·`tests/`·`scripts/` 에서 쓰이는지)
 - [ ] **안 쓰는 의존성** — `package.json` dependencies(현재 0)와 실제 import 0건인 패키지
 - [ ] **불안정 테스트(flaky)** — `node --test tests/*.test.mjs` 와 `python3 tests/e2e_ui.py --serve` 를 3번 돌려 결과가 바뀌는 검사 표시와 원인 한 줄
-- [ ] **CI 시간** — `.github/workflows/ci.yml` 최근 3회 실행 시간과 지난주 대비 증감(분)
+- [ ] **CI 시간** — `.github/workflows/ci.yml` · `http-check.yml` 최근 3회 실행 시간과 지난주 대비 증감(분)
 - [ ] **번들 · 저장소 용량** — `data/tracks.json`(KB), `docs/screenshots/` 합계, 가장 큰 파일 TOP 5
 - [ ] **문서 최신화** — `python3 scripts/verify_doc_sync.py --gate` 가 "어긋남 0" 인지(README·BENCHMARK_REPORT·PRODUCT·index.html 수치가 `reports/benchmark.json` 과 같은가)
 - [ ] **의존성 · 보안** — 비밀 키·전화번호·개인정보 섞임 0, `data/tracks.json` 의 `preview`·`cover` 가 MusicFast 공개 버킷 호스트 하나인지(단위 시험), 외부 요청 0 유지

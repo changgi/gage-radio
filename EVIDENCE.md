@@ -62,6 +62,8 @@
 - 라이선스: 무료 BGM 3곡 목록 · BGM Business 안내 · 실측표 3행 · 시나리오 24행
 - 390×844: `scrollWidth - clientWidth = 0` · 터치 대상 ≥44px · 한계 절 존재
 
+라이브 재확인: `e2e-results-live.json` 27/27(2026-12-29, https://changgi.github.io/gage-radio/).
+
 캡처: `docs/screenshots/01-hero-desktop.png` · `02-demo-desktop.png` · `03-licence-desktop.png` · `04-bench-desktop.png` · `05-hero-390.png` · `06-demo-390.png` · `og-cover.png`(1200×630, `scripts/make_og.py`).
 
 ## 5. 단위 시험 — `tests/engine.test.mjs` (14개)
@@ -77,7 +79,8 @@
 | ui-craft (`verify_ui_craft.py --strict --gate`) | 100.0 A+ | `docs/ui-craft-local.json` · `docs/ui-craft-live.json` |
 | slop_scan (`--gate`) | 0건 | `docs/slop-scan.json` |
 | NextSAST | 0건 | `docs/nextsast.json` |
-| GitHub Actions CI | gitleaks · 시험 · 벤치마크 게이트 · 문서 대조 · HTTP 200 | `.github/workflows/ci.yml` |
+| GitHub Actions CI | gitleaks · 구문 · 단위 14 · 벤치마크 게이트 · 문서 대조 (`ci.yml`) + 로컬 서버 200 (`http-check.yml`) — 둘 다 success | `.github/workflows/ci.yml` · `.github/workflows/http-check.yml` |
+| 라이브 Pages | `https://changgi.github.io/gage-radio/` HTTP 200 · Pages `built` (main / root) · 실브라우저 e2e 27/27 · ui-craft live 100.0 A+ | `docs/screenshots/e2e-results-live.json` · `docs/ui-craft-live.json` |
 
 ## 7. 이 증빙이 말하지 않는 것
 
