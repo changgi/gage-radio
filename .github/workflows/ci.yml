@@ -1,0 +1,52 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    name: 단위 시험 · 벤치마크 게이트 · 문서 대조 · 화면 200
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: 저장소 받기
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+
+      - name: 시크릿 스캔 (gitleaks)
+        uses: gitleaks/gitleaks-action@v2
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+
+      - name: Node.js 22 설정
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: 구문 검사
+        run: |
+          node --check engine/radio-engine.js
+          node --check app/app.js
+          node --check scripts/run_engine.mjs
+
+      - name: 단위 시험 (14개)
+        run: node --test tests/*.test.mjs
+
+      - name: 벤치마크 게이트 (24 시나리오 · 7회 반복 · 보고서는 쓰지 않음)
+        run: python3 scripts/benchmark.py --gate
+
+      - name: 문서 수치 대조
+        run: python3 scripts/verify_doc_sync.py --gate
