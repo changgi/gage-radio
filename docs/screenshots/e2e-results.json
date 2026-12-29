@@ -1,0 +1,151 @@
+{
+  "base": "http://127.0.0.1:8799",
+  "passed": 27,
+  "total": 27,
+  "results": [
+    {
+      "ok": true,
+      "name": "h1 하나",
+      "detail": "1"
+    },
+    {
+      "ok": true,
+      "name": "h1 제목",
+      "detail": "1,100곡 중 우리 가게 12곡, 30초에"
+    },
+    {
+      "ok": true,
+      "name": "첫 화면 12곡 카드",
+      "detail": "12"
+    },
+    {
+      "ok": true,
+      "name": "카탈로그 1,117곡",
+      "detail": "1,117"
+    },
+    {
+      "ok": true,
+      "name": "불러오기 안내",
+      "detail": "MusicFast 1,117곡을 불러왔어요 — 아침 396 · 오후 1071 · 밤 390"
+    },
+    {
+      "ok": true,
+      "name": "기본 조건 적합 12/12",
+      "detail": "조건 적합 12/12\n아침 · 잔잔\n여성 보컬"
+    },
+    {
+      "ok": true,
+      "name": "MusicFast 곡 링크",
+      "detail": ""
+    },
+    {
+      "ok": true,
+      "name": "밤·그리움 12곡",
+      "detail": "12"
+    },
+    {
+      "ok": true,
+      "name": "밤·그리움 적합 12/12",
+      "detail": "조건 적합 12/12\n밤 · 그리움\n여성 보컬"
+    },
+    {
+      "ok": true,
+      "name": "시나리오 S02 장르 적용",
+      "detail": "시티팝"
+    },
+    {
+      "ok": true,
+      "name": "시나리오 S02 보컬 적용",
+      "detail": "남성"
+    },
+    {
+      "ok": true,
+      "name": "S02 12곡 적합",
+      "detail": ""
+    },
+    {
+      "ok": true,
+      "name": "다시 섞기 횟수",
+      "detail": "· 도출 0.50ms · 2번째 섞기"
+    },
+    {
+      "ok": true,
+      "name": "다시 섞기로 목록 변경",
+      "detail": "벚꽃길 첫 번째 → 벚꽃길 첫 번째"
+    },
+    {
+      "ok": true,
+      "name": "플레이어 표시",
+      "detail": ""
+    },
+    {
+      "ok": true,
+      "name": "미리듣기 mp3 주소",
+      "detail": "views/0201-beotkkotgil-cheotbeonjjae.mp3"
+    },
+    {
+      "ok": true,
+      "name": "플레이어 링크",
+      "detail": ""
+    },
+    {
+      "ok": true,
+      "name": "무료 BGM 3곡 목록",
+      "detail": "3"
+    },
+    {
+      "ok": true,
+      "name": "매장 재생 라이선스 안내",
+      "detail": ""
+    },
+    {
+      "ok": true,
+      "name": "실측표 3행",
+      "detail": "3"
+    },
+    {
+      "ok": true,
+      "name": "시나리오 표 24행",
+      "detail": "24"
+    },
+    {
+      "ok": true,
+      "name": "실측표 적합률 100.0%",
+      "detail": ""
+    },
+    {
+      "ok": true,
+      "name": "내부 시나리오 실측 명시",
+      "detail": ""
+    },
+    {
+      "ok": true,
+      "name": "한계 절 존재",
+      "detail": ""
+    },
+    {
+      "ok": true,
+      "name": "390px 가로 넘침 0",
+      "detail": "scrollWidth-clientWidth=0"
+    },
+    {
+      "ok": true,
+      "name": "터치 대상 ≥44px",
+      "detail": ""
+    },
+    {
+      "ok": true,
+      "name": "콘솔 오류 0",
+      "detail": ""
+    }
+  ],
+  "console_errors": [],
+  "shots": [
+    "01-hero-desktop.png",
+    "02-demo-desktop.png",
+    "03-licence-desktop.png",
+    "04-bench-desktop.png",
+    "05-hero-390.png",
+    "06-demo-390.png"
+  ]
+}

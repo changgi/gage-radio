@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>가게 라디오 — 1,100곡 중 우리 가게 12곡, 30초에</title>
+<meta name="description" content="MusicFast 카탈로그 1,117곡에서 시간대·분위기·보컬·장르 조건으로 우리 가게에 맞는 12곡을 30초 안에 고르는 가게 라디오. 미리듣기와 라이선스 안내 포함." />
+<meta name="theme-color" content="#2c2018" />
+<link rel="canonical" href="https://changgi.github.io/gage-radio/" />
+<meta property="og:title" content="1,100곡 중 우리 가게 12곡, 30초에 — 가게 라디오" />
+<meta property="og:description" content="동네 카페 사장님을 위한 12곡 추천. 1,117곡에서 조건에 맞는 12곡을 0.1밀리초에. 내부 시나리오 24개 실측 적합률 100%." />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://changgi.github.io/gage-radio/" />
+<meta property="og:image" content="https://changgi.github.io/gage-radio/docs/screenshots/og-cover.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:site_name" content="가게 라디오" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="1,100곡 중 우리 가게 12곡, 30초에 — 가게 라디오" />
+<meta name="twitter:description" content="동네 카페 사장님을 위한 12곡 추천. 1,117곡에서 조건에 맞는 12곡을 0.1밀리초에." />
+<meta name="twitter:image" content="https://changgi.github.io/gage-radio/docs/screenshots/og-cover.png" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23a8431f'/%3E%3Ctext x='16' y='23' text-anchor='middle' font-family='Georgia,serif' font-size='19' fill='%23fff7ec'%3E%EA%B0%80%3C/text%3E%3C/svg%3E" />
+<link rel="stylesheet" href="./app/styles.css" />
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="#top" aria-label="가게 라디오 처음으로">
+      <span class="brand-mark" aria-hidden="true">가</span>
+      <span class="brand-name">가게 라디오</span>
+      <span class="brand-sub">Gage Radio</span>
+    </a>
+    <nav class="nav" aria-label="화면 이동">
+      <a href="#demo">12곡 뽑기</a>
+      <a href="#licence">라이선스</a>
+      <a href="#bench">실측</a>
+      <a href="#how">만든 과정</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- ① 첫 화면: 제목 + 전→후 + 페르소나 -->
+  <section class="hero" id="top" aria-labelledby="h-title">
+    <div class="hero-copy">
+      <p class="eyebrow">2026 AI 불씨 타산지석 9호 · 동네 카페 사장님을 위한</p>
+      <h1 id="h-title">1,100곡 중 우리 가게 12곡, <span class="nowrap">30초에</span></h1>
+      <p class="lede">MusicFast 카탈로그 <strong>1,117곡</strong>에서 <b>시간대·분위기·보컬·장르</b> 조건으로 우리 가게에 맞는 <strong>12곡</strong>을 고릅니다. 곡마다 미리듣기 링크와 라이선스 안내를 함께 붙입니다.</p>
+      <div class="hero-actions">
+        <a class="btn primary" href="#demo">우리 가게 12곡 뽑기</a>
+        <a class="btn ghost" href="#bench">실측표 보기</a>
+      </div>
+    </div>
+    <div class="dial-card" aria-label="가게 라디오 다이얼 요약">
+      <div class="dial-top">
+        <span class="dial-label">오늘의 카탈로그</span>
+        <span class="dial-count"><span id="stat-total">1,117</span>곡</span>
+      </div>
+      <div class="dial-band" aria-hidden="true"></div>
+      <div class="dial-ticks" aria-hidden="true"><span>아침</span><span>오후</span><span>밤</span></div>
+      <dl class="dial-stats">
+        <div><dt>우리 가게</dt><dd id="stat-pick">12곡</dd></div>
+        <div><dt>조건 적합률</dt><dd id="stat-fit">100%</dd></div>
+        <div><dt>도출 시간</dt><dd id="stat-ms">0.2ms</dd></div>
+        <div><dt>시나리오</dt><dd id="stat-sc">24/24</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="persona" aria-labelledby="h-persona">
+    <h2 id="h-persona" class="sr-only">한 사람의 하루</h2>
+    <div class="persona-card">
+      <span class="persona-tag" aria-hidden="true">오늘의 사장님</span>
+      <p><strong>김선주(48)</strong> · 서울 연남동 <b>골목 커피</b> 사장님, 오픈 3년 차</p>
+      <p>아침 8시 문 열기 전, 1,100곡 목록을 손가락으로 내리며 <b>3시간짜리 플레이리스트</b>를 고르다 지쳤습니다.</p>
+      <p>좋아하는 곡을 골라도 <b>매장에서 틀어도 되는 곡인지</b> 늘 불안합니다.</p>
+    </div>
+  </section>
+
+  <!-- ② 전→후 숫자 -->
+  <section class="strip" aria-label="전과 후 숫자">
+    <div class="strip-grid">
+      <div class="strip-cell"><span class="strip-k">고르는 곡</span><span class="strip-v"><s>1,117곡</s> → 12곡</span></div>
+      <div class="strip-cell"><span class="strip-k">고르는 시간</span><span class="strip-v"><s>29.5분</s> → 0.2ms</span></div>
+      <div class="strip-cell"><span class="strip-k">조건 적합률</span><span class="strip-v"><s>7.6%</s> → 100.0%</span></div>
+      <div class="strip-cell"><span class="strip-k">내부 시나리오</span><span class="strip-v">24개 · 24/24</span></div>
+    </div>
+    <p class="strip-note">내부 시나리오 24개 실측입니다. 실사용자 수가 아닙니다. 29.5분은 카탈로그를 순서대로 훑을 때(한 곡 5초 가정) 평균 353.4곡을 봐야 12곡이 나온다는 계산입니다.</p>
+  </section>
+
+  <!-- ③ 직접 만져보는 데모 -->
+  <section class="view" id="demo" aria-labelledby="h-demo">
+    <div class="section-head">
+      <p class="eyebrow">직접 만져보기</p>
+      <h2 id="h-demo">우리 가게 라디오 맞추기</h2>
+      <p class="section-lede">시간대와 분위기를 고르고 <b>12곡 뽑기</b>를 누르면, 조건에 맞는 12곡과 미리듣기 링크가 나옵니다. 곡을 누르면 42초 미리듣기가 재생됩니다.</p>
+    </div>
+
+    <div class="workbench">
+      <form class="controls" id="controls" aria-label="추천 조건">
+        <div class="control">
+          <label class="control-label" for="sel-scenario">가게 예시로 채우기 <span class="hint">(선택)</span></label>
+          <select id="sel-scenario" name="scenario">
+            <option value="">직접 고르기</option>
+          </select>
+        </div>
+
+        <fieldset class="control">
+          <legend class="control-label">시간대</legend>
+          <div class="seg" id="seg-time" role="radiogroup" aria-label="시간대"></div>
+        </fieldset>
+
+        <fieldset class="control">
+          <legend class="control-label">분위기</legend>
+          <div class="chips" id="chips-mood" role="radiogroup" aria-label="분위기"></div>
+          <p class="hint" id="mood-help"></p>
+        </fieldset>
+
+        <div class="control-row">
+          <div class="control">
+            <label class="control-label" for="sel-vocal">보컬</label>
+            <select id="sel-vocal" name="vocal">
+              <option value="상관없음">상관없음</option>
+              <option value="여성">여성</option>
+              <option value="남성">남성</option>
+              <option value="듀엣">듀엣</option>
+              <option value="합창·어린이">합창·어린이</option>
+            </select>
+          </div>
+          <div class="control">
+            <label class="control-label" for="sel-genre">장르</label>
+            <select id="sel-genre" name="genre">
+              <option value="상관없음">상관없음</option>
+            </select>
+          </div>
+          <div class="control">
+            <label class="control-label" for="sel-arrangement">편곡 취향</label>
+            <select id="sel-arrangement" name="arrangement">
+              <option value="상관없음">상관없음</option>
+              <option value="악기 중심">악기 중심 (피아노·재즈·어쿠스틱)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="control-actions">
+          <button type="submit" class="btn primary" id="btn-run">12곡 뽑기</button>
+          <button type="button" class="btn ghost" id="btn-shuffle">다시 섞기</button>
+          <button type="button" class="btn ghost" id="btn-copy">목록 복사</button>
+        </div>
+        <p class="hint" id="load-note" role="status">카탈로그를 불러오는 중…</p>
+      </form>
+
+      <div class="result" id="result" aria-live="polite">
+        <div class="result-head">
+          <div>
+            <h3 class="result-title" id="result-title">우리 가게 12곡</h3>
+            <p class="result-sub" id="result-sub">조건을 고르고 12곡 뽑기를 눌러 주세요.</p>
+          </div>
+          <div class="result-badges" id="result-badges"></div>
+        </div>
+        <p class="relax-note" id="relax-note" hidden></p>
+        <div class="songs" id="songs"></div>
+        <div class="player" id="player" hidden>
+          <span class="player-label">미리듣기 42초</span>
+          <strong id="player-title"></strong>
+          <audio id="preview-audio" controls preload="none"></audio>
+          <a class="player-link" id="player-link" href="https://musicfast.archives.ai.kr/" target="_blank" rel="noopener">MusicFast에서 보기 ↗</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 라이선스 -->
+  <section class="view" id="licence" aria-labelledby="h-licence">
+    <div class="section-head">
+      <p class="eyebrow">매장에서 틀어도 되나요?</p>
+      <h2 id="h-licence">라이선스 안내</h2>
+      <p class="section-lede">가게 라디오는 곡을 고르고 <b>미리듣기</b>까지만 합니다. 결제·계약은 대행하지 않고, MusicFast 라이선스 페이지(2026-12-27 v1)를 그대로 옮겨 적습니다.</p>
+    </div>
+    <div class="lic-grid">
+      <article class="lic-card ok">
+        <h3>42초 미리듣기 · 무료</h3>
+        <p>로그인 없이 모든 곡의 첫 42초를 들을 수 있습니다. 가게 라디오의 재생 버튼도 이 미리듣기입니다.</p>
+      </article>
+      <article class="lic-card warn">
+        <h3>매장 재생 · BGM Business 패스</h3>
+        <p>매장에서 트는 것은 <b>오프라인 매장 재생</b>이라 <b>BGM Business 패스</b>가 필요합니다. ₩49,900/월 · ₩399,000/년(5석). 개인 감상용 코인·30일/365일 패스로는 매장 재생이 안 됩니다.</p>
+      </article>
+      <article class="lic-card">
+        <h3>지금 상태: 오픈 준비중</h3>
+        <p>상업 라이선스 상품은 2026-12-29 현재 오픈 준비중(사전 문의)이라 아직 결제가 열리지 않았습니다. 먼저 <b>무료 상업용 BGM 3곡</b>으로 확인할 수 있습니다.</p>
+      </article>
+      <article class="lic-card">
+        <h3>번들 5종 · ₩12,900/개</h3>
+        <p>무드별 30곡 팩(MP3·커버·가사/LRC, 1채널 상업 이용). 3개를 고르면 ₩29,900. 매장 재생이 아니라 크리에이터 채널용입니다.</p>
+      </article>
+      <article class="lic-card">
+        <h3>무료 상업용 BGM 3곡</h3>
+        <ul class="lic-list" id="lead-magnet-list"></ul>
+      </article>
+      <article class="lic-card">
+        <h3>AI 제작 고지 · 금지</h3>
+        <p>모든 음원은 생성형 AI로 제작되었습니다. 원음 재판매·스트리밍 등록, Content ID 등록, AI 학습은 금지입니다. 자세한 조건은 <a href="https://musicfast.archives.ai.kr/license" target="_blank" rel="noopener">MusicFast 라이선스</a> 원문이 우선합니다.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ④ 실측표 -->
+  <section class="view" id="bench" aria-labelledby="h-bench">
+    <div class="section-head">
+      <p class="eyebrow">before → after</p>
+      <h2 id="h-bench">실측표</h2>
+      <p class="section-lede">가게 시나리오 <b>24개</b> · MusicFast <b>1,117곡</b> · 7회 반복(168회 실행). <b>내부 시나리오 실측, 실사용자 수 아님.</b></p>
+    </div>
+    <div class="table-wrap">
+      <table class="bench-table" id="bench-table">
+        <caption>시스템별 비교 — 곡 12곡을 뽑았을 때 요청 조건을 모두 만족한 곡의 비율</caption>
+        <thead>
+          <tr><th scope="col">시스템</th><th scope="col">필터 적합률</th><th scope="col">12곡 모두 충족한 시나리오</th><th scope="col">비고</th></tr>
+        </thead>
+        <tbody id="bench-body">
+          <tr><td>단순 Baseline ① 차트 상위 12곡</td><td>7.6%</td><td>0 / 24</td><td>인기순 그대로</td></tr>
+          <tr><td>단순 Baseline ② 장르 하나만 보고 앞 12곡</td><td>49.6%</td><td>—</td><td>시간·분위기·보컬 무시</td></tr>
+          <tr class="best"><td>가게 라디오 (engine/radio-engine.js)</td><td>100.0%</td><td>24 / 24</td><td>12곡 도출 중앙 0.158ms</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="bench-cards" id="bench-cards" aria-label="실측 요약">
+      <div class="bench-card"><span>도출 시간 중앙값</span><strong id="b-median">0.158 ms</strong><small>30초 예산의 0.00053%</small></div>
+      <div class="bench-card"><span>p95</span><strong id="b-p95">0.767 ms</strong><small>168회 실행</small></div>
+      <div class="bench-card"><span>순서대로 훑기</span><strong id="b-scan">평균 353.4곡</strong><small>최대 1,004곡 · 5초 가정 시 29.5분</small></div>
+      <div class="bench-card"><span>12곡 다양성</span><strong id="b-diversity">14개 시리즈</strong><small>서로 다른 시리즈 · 장르 48개</small></div>
+    </div>
+
+    <details class="sc-details">
+      <summary>시나리오 24개 표 펼치기</summary>
+      <div class="table-wrap">
+        <table class="bench-table small" id="sc-table">
+          <thead><tr><th scope="col">#</th><th scope="col">가게 · 조건</th><th scope="col">후보</th><th scope="col">차트 12</th><th scope="col">장르만</th><th scope="col">가게 라디오</th></tr></thead>
+          <tbody id="sc-body"></tbody>
+        </table>
+      </div>
+    </details>
+    <p class="bench-note">적합률은 화면과 같은 <code>engine/radio-engine.js</code>로 12곡을 뽑은 뒤 그 12곡이 요청한 시간대·분위기·보컬·장르를 모두 만족하는지로 잽니다. Baseline 도 같은 기준 태그로 채점했습니다(파이썬 태그 교차 불일치 0건).</p>
+  </section>
+
+  <!-- ⑤ 만든 과정 -->
+  <section class="view" id="how" aria-labelledby="h-how">
+    <div class="section-head">
+      <p class="eyebrow">AI와 대화해 만든 과정</p>
+      <h2 id="h-how">만든 과정 — 실패 두 번, 규칙표 한 장</h2>
+    </div>
+    <div class="how-grid">
+      <div class="how-card">
+        <h3>처음엔 장르 하나로 잘랐다</h3>
+        <p>가장 먼저 한 일은 장르만 보고 앞 12곡을 자르는 것이었습니다. 그런데 시간대·분위기·보컬까지 요구하면 12곡 중 절반만 조건에 맞았습니다(장르만 거른 기준 <b>49.6%</b>). “카페 재즈”를 눌러도 활기찬 출근길 곡이 섞였습니다.</p>
+      </div>
+      <div class="how-card">
+        <h3>시나리오를 짜다 후보가 3곡 뿐인 조합을 만났다</h3>
+        <p>“밤 · 따뜻 · 듀엣 · 네오 소울”처럼 조건을 네 개 겹치면 카탈로그에 맞는 곡이 <b>3곡</b>뿐이었습니다. 그래서 조건을 풀어야 할 때는 <b>편곡 → 보컬 → 장르 → 분위기 → 시간대</b> 순서로 하나씩 풀고, 무엇을 풀었는지 화면에 남기게 했습니다. 실측 시나리오 24개는 후보가 12곡 이상인 조합으로 골랐습니다.</p>
+      </div>
+      <div class="how-card">
+        <h3>분류 기준을 드러내는 규칙표</h3>
+        <p>MusicFast의 <code>categories</code>·<code>genreLabel</code>·<code>vocal</code>을 그대로 읽어 시간대·분위기 태그를 붙이는 규칙표를 <code>engine/radio-engine.js</code> 한 곳에 두었습니다. 같은 코드를 화면과 Python 벤치마크가 함께 쓰고, 1,117곡의 태그를 JS와 Python으로 교차 확인해 <b>불일치 0건</b>을 확인했습니다.</p>
+      </div>
+      <div class="how-card">
+        <h3>만들면서 확인한 것</h3>
+        <p>MusicFast 실제 카탈로그 1,117곡(가사·LRC 제외)을 저장소에 넣었고, 라이선스 안내는 라이브 <code>/license</code>(2026-12-27 v1)에서 옮겼습니다. 미리듣기는 MusicFast가 공개한 42초 프리뷰 주소를 쓰며, 로그인·결제·외부 API 키는 쓰지 않습니다.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ⑥ 한계 -->
+  <section class="view" id="limits" aria-labelledby="h-limits">
+    <div class="section-head">
+      <p class="eyebrow">읽기 전에</p>
+      <h2 id="h-limits">한계 · 면책</h2>
+    </div>
+    <ul class="limits">
+      <li><b>내부 시나리오 실측입니다.</b> 24개 가게 시나리오와 1,117곡 카탈로그로 잰 값이며, 실제 카페 사장님 수나 매출 개선 수치가 아닙니다.</li>
+      <li><b>분위기 분류는 규칙 기반입니다.</b> 사람이 귀를 대고 판정한 것이 아니라 MusicFast 메타데이터(categories · genreLabel · description)의 키워드로 붙인 태그입니다.</li>
+      <li><b>‘연주곡’ 표시가 없습니다.</b> 카탈로그의 모든 곡에 보컬 유형이 기록돼 있어, ‘악기 중심’ 편곡은 장르·설명의 악기 키워드(피아노·재즈·어쿠스틱 등)로 고릅니다.</li>
+      <li><b>미리듣기는 네트워크가 필요합니다.</b> 42초 프리뷰는 MusicFast의 공개 저장소에서 바로 재생되며, 연결이 안 되면 재생 대신 MusicFast 곡 페이지 링크를 제공합니다.</li>
+      <li><b>라이선스 안내는 요약입니다.</b> 2026-12-27 v1 기준이며 계약서 원문이 우선합니다. 매장 재생·상업 이용 허락 여부는 MusicFast 라이선스와 계약으로 확인해야 하고, 이 앱은 결제·계약·법률 자문을 하지 않습니다.</li>
+      <li><b>곡의 권리는 AiM(MusicFast)에 있습니다.</b> 카탈로그 메타데이터만 공개 라이선스(MIT) 저장소에 포함했고, 음원 파일·가사는 넣지 않았습니다.</li>
+    </ul>
+  </section>
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-col">
+      <strong>가게 라디오</strong>
+      <span>2026 「AI 불씨」 타산지석 9호. 브라우저 안에서 결정적으로 실행됩니다(서버·외부 API·키 없음). 곡 데이터는 MusicFast 공개 카탈로그 1,117곡.</span>
+    </div>
+    <div class="footer-col">
+      <a href="https://github.com/changgi/gage-radio">GitHub changgi/gage-radio</a>
+      <a href="./BENCHMARK_REPORT.md">BENCHMARK_REPORT.md</a>
+      <a href="./EVIDENCE.md">EVIDENCE.md</a>
+    </div>
+    <div class="footer-col">
+      <a href="https://musicfast.archives.ai.kr/charts" target="_blank" rel="noopener">MusicFast 차트</a>
+      <a href="https://musicfast.archives.ai.kr/license" target="_blank" rel="noopener">MusicFast 라이선스</a>
+      <span>라이선스 안내 기준일 2026-12-27</span>
+    </div>
+  </div>
+</footer>
+
+<script type="module" src="./app/app.js"></script>
+</body>
+</html>

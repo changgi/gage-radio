@@ -1,0 +1,146 @@
+{
+  "source": {
+    "site": "MusicFast",
+    "artist": "AiM",
+    "generatedFrom": "aimchart-1000 (20261222) (1,000) · aimchart-100 (20261221) (100) · aimchart-kayo (20261220) (5) · christmas-eve (20261224) (3) · christmas-series (7) · tunee-test (20261226) (2)",
+    "generatedAt": "2026-12-26T16:19:31+00:00",
+    "catalogUrl": "https://musicfast.archives.ai.kr/charts",
+    "licenseUrl": "https://musicfast.archives.ai.kr/license",
+    "tracksIncluded": 1117,
+    "fieldsDropped": [
+      "lyrics",
+      "lrc",
+      "audioPath",
+      "coverPath",
+      "previewPath",
+      "coinPrice",
+      "previewSeconds"
+    ],
+    "note": "공개된 MusicFast 카탈로그 실제 메타데이터. 가사·LRC·오디오 파일은 넣지 않았다."
+  },
+  "counts": {
+    "total": 1117,
+    "free": 15,
+    "genres": 63,
+    "series": 15,
+    "previewSeconds": 42
+  },
+  "genres": [
+    "EDM",
+    "K-댄스",
+    "OST",
+    "R&B",
+    "가스펠 팝",
+    "국악",
+    "네오 소울",
+    "네오 포크",
+    "누디스코",
+    "댄스",
+    "동요",
+    "드림 신스팝",
+    "드림팝",
+    "따뜻한 합창",
+    "락",
+    "레트로 댄스",
+    "로파이 어쿠스틱",
+    "멜로딕 하우스",
+    "발라드",
+    "보사노바",
+    "보사노바 팝",
+    "보컬 재즈",
+    "서사 OST",
+    "서프 포크",
+    "세미 트로트",
+    "스윙",
+    "시티 일렉트로",
+    "시티팝",
+    "신스 발라드",
+    "신스웨이브",
+    "신스팝",
+    "어쿠스틱 R&B",
+    "어쿠스틱 발라드",
+    "어쿠스틱 소울",
+    "어쿠스틱 인디",
+    "어쿠스틱 팝",
+    "어쿠스틱 포크",
+    "에픽 팝",
+    "오케스트라 발라드",
+    "윈터 팝",
+    "인디",
+    "인디 팝",
+    "인디 포크",
+    "일렉트로 댄스",
+    "일렉트로 시티팝",
+    "일렉트로 팝",
+    "재즈",
+    "재즈 팝",
+    "정통 트로트",
+    "찬양",
+    "캐럴",
+    "트로트",
+    "팝",
+    "펑키 팝",
+    "포크",
+    "퓨전 국악",
+    "퓨처 베이스",
+    "퓨처 펑크",
+    "피날레",
+    "하우스",
+    "하우스 팝",
+    "힐링 포크",
+    "힙합"
+  ],
+  "licence": {
+    "updatedAt": "2026-12-27",
+    "version": "v1",
+    "summary": "42초 미리듣기는 로그인 없이 무료. 매장 재생은 개인 감상용 코인·패스가 아니라 상업 라이선스(BGM Business 패스)가 따로 필요하며, 2026-12-29 현재 상업 라이선스 상품은 오픈 준비중(사전 문의)이다.",
+    "personal": {
+      "note": "코인 잠금 해제·30일/365일 무제한 패스는 개인 감상·개인 창작물용. 매장 재생·광고·앱·게임에는 상업 라이선스가 따로 필요."
+    },
+    "commercialPasses": [
+      {
+        "name": "BGM Creator 패스",
+        "target": "1인 크리에이터·유튜버·숏폼·팟캐스트",
+        "krwMonth": 14900,
+        "krwYear": 99000,
+        "usdMonth": 14.99,
+        "usdYear": 99
+      },
+      {
+        "name": "BGM Business 패스",
+        "target": "매장·기업·광고·앱·게임·행사",
+        "krwMonth": 49900,
+        "krwYear": 399000,
+        "usdMonth": 49.99,
+        "usdYear": 399
+      }
+    ],
+    "bundles": {
+      "count": 5,
+      "krwEach": 12900,
+      "usdEach": 12.99,
+      "krwThree": 29900,
+      "usdThree": 29.99,
+      "note": "무드별 30곡 팩, 크리에이터 1채널 상업 이용"
+    },
+    "leadMagnet": [
+      {
+        "id": "0001-saebyeok-du-siui-piano",
+        "title": "새벽 두 시의 피아노",
+        "role": "잔잔한 피아노 발라드"
+      },
+      {
+        "id": "0201-beotkkotgil-cheotbeonjjae",
+        "title": "벚꽃길 첫 번째",
+        "role": "밝은 어쿠스틱 포크"
+      },
+      {
+        "id": "0701-geu-jangmyeoneseo-dasi-manna",
+        "title": "그 장면에서 다시 만나",
+        "role": "웅장한 오케스트라 발라드"
+      }
+    ],
+    "status": "상업 라이선스 상품은 2026-12-29 현재 오픈 준비중 — 이 앱은 결제하지 않고 미리듣기 링크와 안내만 한다.",
+    "aiNotice": "모든 음원은 생성형 AI로 제작되었으며, 게시 플랫폼이 AI 고지를 요구하면 이용자가 설정에서 표시한다."
+  }
+}

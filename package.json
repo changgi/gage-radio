@@ -1,0 +1,13 @@
+{
+  "name": "gage-radio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "1,100곡 중 우리 가게 12곡, 30초에 — 가게 라디오 (MusicFast 카탈로그 조건 추천)",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "bench": "python3 scripts/benchmark.py",
+    "bench:gate": "python3 scripts/benchmark.py --gate"
+  },
+  "engines": { "node": ">=20" }
+}
